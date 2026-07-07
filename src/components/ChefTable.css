@@ -1,0 +1,123 @@
+.chef-table-section {
+  width: 100%;
+  background: #f5f2ee;
+  padding: 80px 20px;
+  text-align: center ;
+  justify-content: center;
+}
+
+.chef-table-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+
+.chef-image {
+  flex: 1;
+}
+
+.chef-image img {
+  width: 100%;
+  max-width: 850px;
+  height: 560px;
+  object-fit: cover;
+  border-radius: 30px;
+  display: block;
+}
+
+.chef-content {
+  flex: 0.7;
+  max-width: 500px;
+}
+
+.chef-label {
+  display: block;
+  color: #c97e59;
+  font-size: 18px;
+  letter-spacing: 6px;
+  margin-bottom: 20px;
+}
+
+.chef-content h2 {
+  font-size: 54px;
+  color: #1f2940;
+  margin-bottom: 25px;
+  font-family: Georgia, serif;
+}
+
+.chef-content p {
+  font-size: 28px;
+  line-height: 1.6;
+  color: #5c6574;
+  margin-bottom: 40px;
+}
+
+.reserve-btn {
+  background: #c97e59;
+  color: white;
+  border: none;
+  padding: 20px 45px;
+  font-size: 22px;
+  font-weight: 600;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reserve-btn:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1024px) {
+  .chef-table-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .chef-content {
+    max-width: 700px;
+  }
+
+  .chef-content h2 {
+    font-size: 42px;
+  }
+
+  .chef-content p {
+    font-size: 20px;
+  }
+
+  .chef-image img {
+    height: 450px;
+  }
+}
+
+@media (max-width: 768px) {
+  .chef-table-section {
+    padding: 60px 15px;
+  }
+
+  .chef-content h2 {
+    font-size: 34px;
+  }
+
+  .chef-content p {
+    font-size: 17px;
+  }
+
+  .chef-label {
+    font-size: 14px;
+    letter-spacing: 4px;
+  }
+
+  .reserve-btn {
+    font-size: 18px;
+    padding: 16px 32px;
+  }
+
+  .chef-image img {
+    height: 320px;
+  }
+}

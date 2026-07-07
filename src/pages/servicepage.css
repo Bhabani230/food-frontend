@@ -1,0 +1,23 @@
+.servicepage-section{
+  width:100%;
+}
+
+/* Vertical spacing between the three sections */
+.servicepage-section + .servicepage-section{
+  margin-top: 20px;
+}
+
+/* Extra breathing room on large screens */
+@media (min-width: 992px){
+  .servicepage-section + .servicepage-section{
+    margin-top: 40px;
+  }
+}
+
+/* Reduce gaps on small screens */
+@media (max-width: 768px){
+  .servicepage-section + .servicepage-section{
+    margin-top: 12px;
+  }
+}
+

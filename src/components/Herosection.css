@@ -1,0 +1,113 @@
+.hero-div{
+  width: 100%;
+  min-height: 100vh;
+  background-image: url("../src/assets/Foodherobg.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 0;
+  padding-top: 90px; /* space for fixed navbar */
+}
+
+
+/* Dark overlay so text doesn't overlap / stay readable */
+.hero-div::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  z-index: 1;
+}
+
+
+/* Mobile responsiveness */
+@media (max-width: 768px){
+  .hero-div{
+    padding: 20px 0;
+    min-height: auto;
+    padding-top: 70px; /* space for fixed navbar (mobile) */
+  }
+
+
+  .hero-div .hero-content{
+    padding: 30px 18px;
+  }
+
+  .hero-content .Hero-heading{
+    font-size: 2rem;
+  }
+
+  .hero-content .hero-para{
+    font-size: 1rem;
+  }
+
+  .hero-buttons{
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+  }
+}
+
+.hero-div .hero-content{
+  width: 100%;
+  height: 100%;
+  padding: 50px 7%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 40px;
+  text-align: center;
+  z-index: 2;
+}
+
+.hero-content .Hero-heading{
+  font-size: 3rem;
+  text-align: center;
+  font-style: italic;
+  text-decoration: dashed;
+  text-decoration-color: aliceblue;
+  color: #fff;
+  font-weight: 700;
+}
+
+.hero-content .hero-para{
+  font-size: 1.2rem;
+  text-align: center;
+  color: #fff;
+  font-weight: 700;
+}
+
+
+.hero-buttons{
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.btn{
+  cursor: pointer;
+  padding: 12px 22px;
+  border: 2px solid rgba(9, 230, 16, 0.8);
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+  font-size: 1rem;
+  transition: 0.2s ease;
+}
+
+.btn:hover{
+  transform: translateY(-2px);
+  background: rgba(255,255,255,0.12);
+}
+
+.btn.primary{
+  border-color: rgba(9, 230, 16, 0.8);
+  background: #fff;
+  color: #111;
+}
+

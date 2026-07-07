@@ -1,0 +1,257 @@
+ 
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 7%;
+    position: fixed;
+    background-color: #fff;
+    top : 0;
+    z-index: 1000;
+}
+
+
+.navbar .nav_left {
+    height: 100%;
+    /* border: 1px solid red; */
+    display: flex;
+    align-items: center;
+    gap: 2px;
+
+}
+
+.navbar .nav_right {
+    width: 30%;
+    height: 100%;
+    /* border: 1px solid red; */
+
+}
+
+.navbar .nav_center {
+    width: 30%;
+    height: 100%;
+    position: relative;
+    /* border: 1px solid red; */
+
+}
+
+
+.navbar .menu {
+
+    display: none;
+    height: 100%;
+    align-items: center;
+    justify-content: end;
+}
+
+.nav_left .logo {
+    width: 20%;
+
+}
+
+.nav_left .heading {
+    font-size: 1.2rem;
+}
+
+/* ==================end left nav========================= */
+
+
+/* ===================start center nav======================= */
+.navbar .nav_center {
+    height: 100%;
+    /* border: 1px solid green; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+}
+
+.nav_center a {
+    text-decoration: none;
+    color: black;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.nav_center .a:hover {
+    color: #ff5722;
+    transition: 0.3s;
+}
+
+
+/* ===================end center nav======================= */
+
+/* ===================start right nav======================= */
+.navbar .nav_right {
+    height: 100%;
+    /* border: 1px solid green; */
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 5px;
+
+}
+
+.nav_right .book-btns {
+    background-color: rgb(115, 184, 3);
+    border: none;
+    color: white;
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 9px;
+    cursor: pointer;
+
+
+}
+
+.nav_right .icon {
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.nav_right .icon:hover {
+    color: #ff5722;
+    transition: 0.3s;
+}
+
+/* ===================end right nav======================= */
+
+/* ===================media query start======================= */
+@media (max-width: 576px) {
+    .nav_left .heading {
+        display: none;
+    }
+
+    .navbar .nav_center {
+        display: none;
+
+    }
+     .navbar .nav_right {
+        display: none;
+    }
+    .nav_left .logo {
+     width: 30%;
+
+     }
+
+}
+@media (max-width: 577px) {
+    .navbar .menu {
+        display: flex;
+    }
+
+  
+
+}
+
+
+
+/* ===================media query end======================= */
+
+/* ===================dropdown start======================= */
+.nav_dropdown_trigger {
+    cursor: pointer;
+    text-transform: lowercase;
+    color: black;
+    font-weight: 500;
+}
+
+
+
+
+.explore-dropdown {
+    position: absolute;
+
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    padding: 10px 0;
+    z-index: 1002;
+    min-width: 160px;
+}
+
+.explore-dropdown a,
+.profile-dropdown a {
+    display: block;
+    padding: 10px 16px;
+    text-decoration: none;
+    color: #111;
+    font-size: 1rem;
+}
+
+.explore-dropdown a:hover,
+.profile-dropdown a:hover {
+    background: rgba(255, 87, 34, 0.08);
+    color: #ff5722;
+}
+
+.profile-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 7%;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    padding: 10px 0;
+    z-index: 1002;
+    min-width: 170px;
+}
+
+/* ===================dropdown end======================= */
+
+/* ===================mobile menu start======================= */
+.navbar .mobile_menu {
+    position: absolute;
+    width: 100%;
+    padding: 10px 7%;
+    background-color: white;
+    top: 60px;
+    left: 0;
+    z-index: 1001;
+}
+
+
+.mobile_menu .mobile_menu_icons {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+ 
+
+}
+.mobile_menu_icons a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+.mobile_menu .mobile_btns{
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+.mobile_btns .book-btn {
+    padding: 0.5rem 1rem;
+    background-color: rgb(233, 90, 8);
+    color: white;
+    font-size: .8rem;
+    border: none;
+    border-radius: 9px;
+    width: 150px;
+
+}
+
+.mobile_btns .ls-btn {
+    padding: 0.5rem 1rem;
+    background-color: green;
+    color: white;
+    font-size: .8rem;
+    border: none;
+    border-radius: 9px;
+    width: 150px;
+    text-align: center;
+}
