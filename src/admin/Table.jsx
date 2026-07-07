@@ -8,7 +8,7 @@ const Table = () => {
   const getAllTables = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:8080/api/table/all"
+        "https://food-backend-rmg5.onrender.com/api/table/all"
       );
 
       setTables(response.data.tables);
@@ -32,7 +32,7 @@ const Table = () => {
 
     try {
       const response = await axios.delete(
-        `http://localhost:8080/api/table/delete/${id}`,
+        `https://food-backend-rmg5.onrender.com/api/table/delete/${id}`,
         {
           withCredentials: true,
         }

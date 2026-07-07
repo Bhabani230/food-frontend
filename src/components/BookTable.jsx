@@ -27,7 +27,7 @@ const BookTable = () => {
       setLoading(true);
 
       const response = await axios.post(
-        "http://localhost:8080/api/table/create",
+        "https://food-backend-rmg5.onrender.com/api/table/create",
         formData
       );
 

@@ -22,7 +22,7 @@ const FoodUpdatePage = () => {
   const getSingleFood = async () => {
     try {
       const response = await axios.get(
-        `http://localhost:8080/api/food/get-single/${id}`,
+        `https://food-backend-rmg5.onrender.com/api/food/get-single/${id}`,
         {
           withCredentials: true,
         }
@@ -83,7 +83,7 @@ const FoodUpdatePage = () => {
       }
 
       const response = await axios.put(
-        `http://localhost:8080/api/food/update/${id}`,
+        `https://food-backend-rmg5.onrender.com/api/food/update/${id}`,
         data,
         {
           withCredentials: true,

@@ -18,7 +18,7 @@ const Register = () => {
   async function handelRegister(e) {
     e.preventDefault();
     try {
-      const response = await axios.post("http://localhost:8080/api/auth/register", { fullName, phoneNo, gender, email, password }, { withCredentials: true })
+      const response = await axios.post("https://food-backend-rmg5.onrender.com/api/auth/register", { fullName, phoneNo, gender, email, password }, { withCredentials: true })
       alert(response.data.message);
       navigate("/login");
     } catch (error) {

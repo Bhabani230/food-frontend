@@ -11,7 +11,7 @@ const AdminContact = () => {
   const getAllContacts = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:8080/api/contact/all",
+        "https://food-backend-rmg5.onrender.com/api/contact/all",
         {
           withCredentials: true,
         }
@@ -41,7 +41,7 @@ const AdminContact = () => {
 
     try {
       const response = await axios.delete(
-        `http://localhost:8080/api/contact/delete/${id}`,
+        `https://food-backend-rmg5.onrender.com/api/contact/delete/${id}`,
         {
           withCredentials: true,
         }

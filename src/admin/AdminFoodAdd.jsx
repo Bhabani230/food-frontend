@@ -50,7 +50,7 @@ const AdminFoodAdd = () => {
       data.append("image", image);
 
       const response = await axios.post(
-        "http://localhost:8080/api/food/create",
+        "https://food-backend-rmg5.onrender.com/api/food/create",
         data,
         {
           withCredentials: true,

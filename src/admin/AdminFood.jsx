@@ -10,7 +10,7 @@ const AdminFood = () => {
     const getAllFoods = async () => {
         try {
             const response = await axios.get(
-                "http://localhost:8080/api/food/all",
+                "https://food-backend-rmg5.onrender.com/api/food/all",
                 {
                     withCredentials: true,
                 }
@@ -29,7 +29,7 @@ const AdminFood = () => {
     }, []);
     const handelDeleteFood = async (id) => {
         try {
-            const response = await axios.delete(`http://localhost:8080/api/food/delete/${id}`, { withCredentials: true })
+            const response = await axios.delete(`https://food-backend-rmg5.onrender.com/api/food/delete/${id}`, { withCredentials: true })
             alert(response.data.message)
             getAllFoods();
 

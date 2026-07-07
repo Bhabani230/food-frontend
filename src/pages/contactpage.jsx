@@ -26,7 +26,7 @@ function ContactPage() {
       setLoading(true);
 
       const response = await axios.post(
-        "http://localhost:8080/api/contact/create",
+        "lhost:8080/api/contact/create",
         formData
       );
 

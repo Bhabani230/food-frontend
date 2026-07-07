@@ -9,7 +9,7 @@ const OurFoods = () => {
   const getAllFoods = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:8080/api/food/all"
+        "https://food-backend-rmg5.onrender.com/api/food/all"
       );
 
       setFoods(response.data.foods);

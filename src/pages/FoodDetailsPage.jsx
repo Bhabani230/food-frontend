@@ -12,7 +12,7 @@ const FoodDetailsPage = () => {
   const getSingleFood = async () => {
     try {
       const response = await axios.get(
-        `http://localhost:8080/api/food/get-single/${id}`
+        `https://food-backend-rmg5.onrender.com/api/food/get-single/${id}`
       );
 
       setFood(response.data.food);
